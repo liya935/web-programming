@@ -52,7 +52,7 @@ if(isset($_POST['submit']))
 
     $errors = [];
 
-    // Name validation
+    
     if(empty($name))
     {
         $errors[] = "Name is required";
@@ -62,7 +62,7 @@ if(isset($_POST['submit']))
         $errors[] = "Invalid name";
     }
 
-    // Age validation
+    
     if(empty($age))
     {
         $errors[] = "Age is required";
@@ -72,7 +72,7 @@ if(isset($_POST['submit']))
         $errors[] = "Invalid age";
     }
 
-    // Phone number validation
+    
     if(empty($phone))
     {
         $errors[] = "Phone number is required";
@@ -82,7 +82,7 @@ if(isset($_POST['submit']))
         $errors[] = "Phone number must contain exactly 10 digits";
     }
 
-    // Email validation
+    
     if(empty($email))
     {
         $errors[] = "Email is required";
@@ -93,13 +93,13 @@ if(isset($_POST['submit']))
         $errors[] = "Please enter a valid Gmail address";
     }
 
-    // Address validation
+    
     if(empty($address))
     {
         $errors[] = "Address is required";
     }
 
-    // Password validation
+   
     if(empty($password))
     {
         $errors[] = "Password is required";
@@ -109,7 +109,7 @@ if(isset($_POST['submit']))
         $errors[] = "Password must contain at least 8 characters";
     }
 
-    // Display all errors in a single alert
+    
     if(!empty($errors))
     {
         $message = implode("\n", $errors);
